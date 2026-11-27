@@ -147,13 +147,23 @@ tbody tr:last-child td{border-bottom:0}
 .cierre .micro{margin-top:24px;color:var(--gris-claro)}
 
 /* pie */
-footer{background:var(--negro);color:var(--gris-claro);border-top:4px solid var(--amarillo);padding:56px 0 110px;font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer{background:var(--negro);color:var(--gris-claro);border-top:4px solid var(--amarillo);padding:clamp(40px,5vw,64px) 0;font-size:14px}
+footer .foot{display:grid;grid-template-columns:1.2fr 1fr 1.3fr;gap:36px clamp(32px,5vw,72px);align-items:start}
 footer .logo{color:#fff}
-footer nav{display:flex;flex-wrap:wrap;gap:12px 28px}
-footer nav a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-footer nav a:hover{color:var(--amarillo)}
-footer .legal{width:100%;font-size:13px;color:var(--gris-claro);border-top:1px solid var(--linea-oscura);padding-top:22px;line-height:1.6}
+footer .foot-tag{margin-top:14px;max-width:30ch;line-height:1.6}
+footer .foot-t{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#fff;border-bottom:1px solid var(--linea-oscura);padding-bottom:14px;margin-bottom:18px}
+footer ul{list-style:none;display:grid;gap:12px}
+footer .foot-col a{color:var(--gris-claro);text-decoration:none;font-size:14px}
+footer .foot-col a:hover{color:var(--amarillo)}
+footer .legal{margin-top:22px;font-size:13px;line-height:1.6;max-width:46ch}
+@media (max-width:980px){
+  footer{padding-bottom:110px}
+  footer .foot{grid-template-columns:1fr 1fr}
+  footer .foot-brand{grid-column:1 / -1}
+}
+@media (max-width:560px){
+  footer .foot{grid-template-columns:1fr}
+}
 
 /* barra fija solo móvil */
 .sticky{display:none;position:fixed;left:0;right:0;bottom:0;padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:var(--negro);z-index:30;transform:translateY(120%);transition:transform .2s}
@@ -219,10 +229,6 @@ footer .legal{width:100%;font-size:13px;color:var(--gris-claro);border-top:1px s
 .svc-link{display:inline-block;margin-top:16px;color:#fff;font-size:13px;font-weight:600;text-underline-offset:3px;text-decoration-color:var(--amarillo);text-decoration-thickness:2px}
 .svc-link:hover{color:var(--amarillo)}
 
-/* pie: servicios */
-footer .foot-serv{width:100%;display:flex;flex-wrap:wrap;gap:10px 28px;border-top:1px solid var(--linea-oscura);padding-top:22px}
-footer .foot-serv a{color:var(--gris-claro);text-decoration:none;font-size:13px}
-footer .foot-serv a:hover{color:var(--amarillo)}
 
 @media (max-width:1100px){
   .nav-links{display:none}
