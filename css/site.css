@@ -151,6 +151,8 @@ footer{background:var(--negro);color:var(--gris-claro);border-top:4px solid var(
 footer .foot{display:grid;grid-template-columns:1.2fr 1fr 1.3fr;gap:36px clamp(32px,5vw,72px);align-items:start}
 footer .logo{color:#fff}
 footer .foot-tag{margin-top:14px;max-width:30ch;line-height:1.6}
+footer .foot-mail{display:inline-block;margin-top:14px;color:var(--gris-claro);text-decoration:none;font-size:14px}
+footer .foot-mail:hover{color:var(--amarillo)}
 footer .foot-t{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#fff;border-bottom:1px solid var(--linea-oscura);padding-bottom:14px;margin-bottom:18px}
 footer ul{list-style:none;display:grid;gap:12px}
 footer .foot-col a{color:var(--gris-claro);text-decoration:none;font-size:14px}
@@ -162,16 +164,18 @@ footer .legal{margin-top:22px;font-size:13px;line-height:1.6;max-width:46ch}
   footer .foot-brand{grid-column:1 / -1}
 }
 @media (max-width:560px){
-  footer{padding-top:36px}
-  footer .foot{grid-template-columns:1fr;gap:28px}
-  footer .foot-brand{padding-bottom:4px}
-  footer .logo{min-height:44px}
-  footer .foot-tag{margin-top:10px;max-width:none}
-  footer .foot-t{margin-bottom:6px;padding-bottom:12px}
-  footer ul{gap:0}
-  footer .foot-col li a{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:12px 0;border-bottom:1px solid var(--linea-oscura);font-size:15px;color:#fff}
-  footer .foot-col li a::after{content:"›";color:var(--amarillo);font-size:22px;line-height:1}
-  footer .legal{margin-top:20px;font-size:12px;line-height:1.65;max-width:none}
+  footer{padding:40px 0 110px}
+  footer .foot{grid-template-columns:1fr;gap:0;text-align:center}
+  footer .foot-brand{display:flex;flex-direction:column;align-items:center;padding-bottom:26px}
+  footer .logo{justify-content:center;min-height:44px;font-size:1.15rem;gap:10px}
+  footer .logo .flag{width:28px;height:28px}
+  footer .foot-tag{display:none}
+  footer .foot-mail{display:inline-flex;align-items:center;min-height:44px;font-size:15px}
+  footer .foot-col{padding:26px 0;border-top:1px solid var(--linea-oscura)}
+  footer .foot-t{border-bottom:0;padding-bottom:0;margin-bottom:8px}
+  footer ul{display:flex;flex-wrap:wrap;justify-content:center;gap:0 26px}
+  footer .foot-col li a{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;font-size:16px;color:var(--gris-claro)}
+  footer .legal{margin:14px auto 0;font-size:12px;line-height:1.65;max-width:34ch}
 }
 
 /* barra fija solo móvil */
