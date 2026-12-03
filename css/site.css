@@ -235,7 +235,8 @@ footer .legal{margin-top:22px;font-size:13px;line-height:1.6;max-width:46ch}
 .prose p{max-width:68ch;margin-bottom:16px;color:var(--tinta-2)}
 .prose a,.related h3 a{color:var(--tinta);font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--amarillo);text-decoration-thickness:2px}
 .items{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--linea);border:1px solid var(--linea);margin-top:8px}
-.related .items{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.related .items{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;background:none;border:0}
+.related .items .card{border:1px solid var(--linea)}
 .related h3 a{text-decoration-thickness:2px}
 
 /* enlace al servicio en las tarjetas de precio de la home */
@@ -294,3 +295,5 @@ footer .legal{margin-top:22px;font-size:13px;line-height:1.6;max-width:46ch}
   .logo .flag{width:20px;height:20px}
   .top .btn-sm{padding:10px 12px;font-size:11px;letter-spacing:.1em}
 }
+#guias .items{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+@media (max-width:720px){#guias .items{grid-template-columns:1fr}}
